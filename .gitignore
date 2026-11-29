@@ -1,0 +1,33 @@
+# ==========================================
+# IDE & System
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+
+
+# ==========================================
+# Environment variables and secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+.env.local
+.env*.local
+
+# ==========================================
+# Python backend
+# ==========================================
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+#large ML artifacts
+*.pkl
+*.pkl.tmp
+*.tmp
